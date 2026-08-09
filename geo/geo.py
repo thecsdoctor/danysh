@@ -57,6 +57,16 @@ def next_visitor():
         return n
 
 
+def current_visitor():
+    """Read the counter WITHOUT incrementing (for read-only consumers like
+    the GitHub profile SVG pipeline)."""
+    try:
+        with open(VISITOR_FILE) as f:
+            return int(f.read().strip() or "0")
+    except Exception:
+        return 0
+
+
 def _private_info():
     return {"city": None, "region": None, "country": None,
             "latitude": None, "longitude": None, "place": "a private network"}
@@ -177,6 +187,9 @@ class Handler(BaseHTTPRequestHandler):
         elif path == "/visit":
             n = next_visitor()
             self._reply((json.dumps({"visitors": n}) + "\n").encode(),
+                        "application/json; charset=utf-8")
+        elif path == "/visitors":
+            self._reply((json.dumps({"visitors": current_visitor()}) + "\n").encode(),
                         "application/json; charset=utf-8")
         elif path == "/_visit":
             n = next_visitor()
