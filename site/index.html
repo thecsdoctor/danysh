@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daniyal Ibrahim — dany.sh</title>
+<meta name="description" content="Daniyal Ibrahim — DevOps engineer & corporate consultant for the German public sector. Home-lab, CV, contact.">
+<meta property="og:title" content="Daniyal Ibrahim — dany.sh">
+<meta property="og:description" content="DevOps engineer & consultant, German public sector. This box builds, ships and hosts my projects.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://dany.sh/">
+<meta property="og:image" content="https://dany.sh/assets/img/servers.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230a0e13'/%3E%3Ctext x='30' y='42' font-family='monospace' font-size='26' fill='%234cc2b4' text-anchor='middle'%3E$_%3C/text%3E%3C/svg%3E">
+<link rel="preload" href="/assets/fonts/jetbrainsmono-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/fonts/fonts.css">
+<link rel="stylesheet" href="/assets/terminal.css">
+</head>
+<body>
+
+<main class="term">
+
+<pre class="art" aria-hidden="true">
+        _
+     __| | __ _ _ __  _   _   ___| |__
+    / _` |/ _` | '_ \| | | | / __| '_ \
+   | (_| | (_| | | | | |_| |_\__ \ | | |
+    \__,_|\__,_|_| |_|\__, (_)___/_| |_|
+                      |___/
+</pre>
+
+<div class="intro">
+  <p class="who"><strong>Daniyal Ibrahim</strong> — DevOps engineer &amp; corporate consultant
+  for the German public sector</p>
+  <p class="dim">Software developer by profession for years — still one by passion.
+  AWS certified: DevOps Engineer Professional · Developer Associate ·
+  Cloud Practitioner. Fluent in German and English.</p>
+  Run <span style="color:var(--cyan)">curl dany.sh</span> in a terminal for the plain-text original.</p>
+</div>
+
+<section aria-labelledby="s-contact">
+  <h2 id="s-contact">Contact</h2>
+  <dl class="rows">
+    <dt>mail</dt>     <dd><a href="mailto:daniyal.ibrahim10@gmail.com">daniyal.ibrahim10@gmail.com</a></dd>
+    <dt>location</dt> <dd>📍 located in Berlin, Germany for now</dd>
+    <dt>linkedin</dt> <dd><a href="https://www.linkedin.com/in/daniyal-ibrahim/">linkedin.com/in/daniyal-ibrahim</a></dd>
+    <dt>github</dt>   <dd><a href="https://github.com/thecsdoctor">github.com/thecsdoctor</a></dd>
+    <dt>dev.to</dt>   <dd><a href="https://dev.to/@thecsdoctor">dev.to/@thecsdoctor</a></dd>
+    <dt>medium</dt>   <dd><a href="https://thecsdoctor.medium.com/">thecsdoctor.medium.com</a></dd>
+    <dt>credly</dt>   <dd><a href="https://www.credly.com/users/thecsdoctor">credly.com/users/thecsdoctor</a> <span class="note">certifications</span></dd>
+  </dl>
+</section>
+
+<section aria-labelledby="s-cv">
+  <h2 id="s-cv">Curriculum vitae</h2>
+  <dl class="rows">
+    <dt>english</dt> <dd><a href="/en/cv">dany.sh/en/cv</a> <span class="note">· <a href="/en/cv.pdf">pdf</a></span></dd>
+    <dt>deutsch</dt> <dd><a href="/de/cv">dany.sh/de/cv</a> <span class="note">· <a href="/de/cv.pdf">pdf</a></span></dd>
+  </dl>
+</section>
+
+<section aria-labelledby="s-hosted">
+  <h2 id="s-hosted">Hosted here</h2>
+  <dl class="rows">
+    <dt>status</dt>  <dd><a href="https://status.thecsdoctor.com">status.thecsdoctor.com</a> <span class="note">uptime + service status</span></dd>
+  </dl>
+</section>
+
+<p class="prompt"><span class="dim">$ curl dany.sh — you are here</span><span class="cursor" aria-hidden="true"></span></p>
+<pre class="geo"><!--# include virtual="/_geo" wait="yes" --></pre>
+
+</main>
+
+<footer>
+  © 2026 Daniyal Ibrahim · dany.sh · @thecsdoctor
+</footer>
+
+<div id="splash" hidden>
+  <div class="splash-box" role="status">
+    <p class="splash-cmd">$ ./greet --visitor</p>
+    <p class="splash-big">welcome<span class="splash-cursor" aria-hidden="true">▊</span></p>
+    <p class="splash-num">you are visitor <span id="splash-n">#…</span></p>
+    <p class="splash-hint">click anywhere or press any key to skip</p>
+  </div>
+</div>
+
+<script>
+// the geo line arrives pre-padded for 78-col terminals; trim + CSS-center it
+document.querySelectorAll(".geo").forEach(function (el) {
+  el.textContent = el.textContent.trim();
+});
+
+// visitor splash: counter comes from the geo sidecar; purely decorative —
+// any failure just skips the splash, the page must never break
+fetch("/visit", {cache: "no-store"})
+  .then(function (r) { return r.json(); })
+  .then(function (d) {
+    if (!d || !d.visitors) return;
+    document.getElementById("splash-n").textContent = "#" + d.visitors;
+    var s = document.getElementById("splash"), gone = false;
+    var done = function () {
+      if (gone) return;
+      gone = true;
+      s.classList.add("bye");
+      setTimeout(function () { s.remove(); }, 400);
+    };
+    s.hidden = false;
+    setTimeout(done, 3400);
+    s.addEventListener("click", done);
+    document.addEventListener("keydown", done, {once: true});
+  })
+  .catch(function () {});
+</script>
+
+</body>
+</html>

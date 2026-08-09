@@ -1,0 +1,189 @@
+[1;36m
+   Daniyal Ibrahim — Lebenslauf[0m
+   [2m30. Juli 2026 · https://dany.sh/de/cv · PDF: https://dany.sh/de/cv.pdf[0m
+
+   [1mDaniyal Ibrahim[0m
+   daniyal.ibrahim10@gmail.com · (+49) 176 6236 1769
+   Dietrich-Bonhoeffer-Str. 9, 15745 Wildau
+   linkedin.com/in/daniyal-ibrahim · github.com/thecsdoctor
+
+   AWS DevOps Engineer Professional · AWS Developer Associate · AWS Cloud Practitioner
+
+[1;33mZUSAMMENFASSUNG[0m
+
+  DevOps-Engineer und Unternehmensberater für den deutschen öffentlichen Sektor
+  seit knapp vier Jahren — zuvor mehrere Jahre Softwareentwickler, aus Berufung
+  nach wie vor. Neben klassischen Automatisierungen, CI/CD-Pipelines,
+  Infrastructure-Scripting und YAMLs arbeitete ich als Cloud Platform & Support
+  Engineer für die Sovereign Google Cloud eines Kunden: Aufbau der Plattform im
+  Team und technischer Support für mehr als 20 Softwareentwicklerteams.
+  AWS-zertifiziert, fließend Deutsch und Englisch.
+
+[1;33mBERUFSERFAHRUNG[0m
+
+  [1mSr. DevOps Engineer — Accenture, Berlin[0m
+  [36mDezember 2024 – heute · Vollzeit[0m
+
+  [1mRolle: DevOps & Support Engineer | Betreuung eines Kunden aus dem öffentlichen Sektor[0m
+
+  [36m➢[0m Softwareentwicklung und -auslieferung in einem agilen Projekt.
+
+  [36m➢[0m Infrastructure as Code (Ansible-Playbooks und -Rollen) für automatisierte,
+
+  [36m➢[0m   konsistente und wiederholbare Serverbereitstellungen auf AWS-EC2-Instanzen
+
+  [36m➢[0m   und On-Premise-RHEL-Servern.
+
+  [36m➢[0m Aufbau und Pflege von CI/CD-Pipelines und Shared Libraries (Jenkins) für
+
+  [36m➢[0m   Continuous Integration, Deployment und Delivery.
+
+  [36m➢[0m Konfiguration von Netzwerkregeln zur Absicherung der Verbindungen zwischen
+
+  [36m➢[0m   Backend-, Frontend- und OIDC-IdP-Containern (Keycloak).
+
+  [36m➢[0m Kundennahe Aufgaben: Deployments auf On-Premise-, Air-Gapped-Servern,
+
+  [36m➢[0m   Benutzerhandbücher, Teilnahme an Kundenterminen.
+
+  [36m➢[0m Pflege und Ausbau einer Suite von Entwicklerwerkzeugen für Produktivität und
+
+  [36m➢[0m   Zusammenarbeit — Zeit- und Kostensenkung, abgesicherte gemeinsame Nutzung
+
+  [36m➢[0m   von Zugangsdaten, bessere Observability durch maßgeschneiderte
+
+  [36m➢[0m   Jenkins-Automatisierungen in der AWS Cloud.
+
+  [36m➢[0m Containerisierung der Anwendungsdienste (Podman) und aller Entwicklerwerkzeuge;
+
+  [36m➢[0m   Migration bestehender Werkzeuge in Container.
+
+  [36m➢[0m Eigeninitiative bei der Analyse der AWS-Cloud-Abrechnung — Senkung der
+
+  [36m➢[0m   AWS-EC2-Kosten um 28 %.
+
+  [36m➢[0m Aufbau und Betrieb einer GenAI-Plattform auf Azure-GPU-VMs (NVIDIA A100).
+
+  [36m➢[0m   Automatisierungsworkflows (n8n) zur Einbindung von Code-Completion- und
+
+  [36m➢[0m   Chat-Assistenten in die IDEs der Entwickler über das Model Context Protocol.
+
+  [36m➢[0m   LLMs (vLLM) mit Vektorspeicher (Qdrant) und PostgreSQL für Persistenz.
+
+  [1mRolle: DevOps Engineer | Unterstützung von Accenture Sales[0m
+
+  [36m➢[0m Unterstützung des Vertriebsteams bei der Erstellung und Präsentation von
+
+  [36m➢[0m   Slidedecks.
+
+  [36m➢[0m Als Ceph Subject Matter Expert federführend für den technischen Teil einer
+
+  [36m➢[0m   RFP-Antwort für einen Schweizer Telekommunikationskunden — PoC-Konzepte zu
+
+  [36m➢[0m   Architektur, Deployment und Datenmigration einer ceph-basierten verteilten
+
+  [36m➢[0m   Speicherlösung mit > 8 Petabyte Datenbestand.
+
+  [36m➢[0m Präsentationen und technische Demonstrationen vor Entscheidungsträgern.
+
+  [1mDevOps Engineer — Capgemini, Berlin[0m
+  [36mAugust 2022 – November 2024 · Vollzeit[0m
+
+  [1mRolle: DevOps Engineer Lead[0m
+
+  [36m➢[0m Onboarding von Entwicklerteams, Moderation von Terminen mit externen
+
+  [36m➢[0m   Stakeholdern, Erstellung von PoCs für Managed Services.
+
+  [36m➢[0m Beitrag zu einer DevSecOps-Community-Initiative: Boilerplate-Pipeline (GitLab
+
+  [36m➢[0m   CI) mit sicherheitsorientierten Schritten für Maven- und npm-Projekte.
+
+  [1mRolle: DevOps- und Cloud-Plattform-Engineer[0m
+
+  [36m➢[0m Im Team Aufbau einer mandantenfähigen Cloud-Plattform in Googles Sovereign
+
+  [36m➢[0m   Cloud mit strikter Projektisolation und Sicherheitskontrollen; IaC mit
+
+  [36m➢[0m   Terraform und Ansible für Cloud- und Kubernetes-Ressourcen.
+
+  [36m➢[0m Einrichtung und Betrieb gemeinsam genutzter Dienste: Ceph-basiertes
+
+  [36m➢[0m   S3-Storage-Cluster, GitHub Enterprise, selbst gehostete GitHub-Actions-Runner,
+
+  [36m➢[0m   Nexus Repository Manager, SonarQube, Passbolt, iTop, Kibana, Grafana u.v.m.
+
+  [36m➢[0m CI/CD-Pipelines für GitLab CI und GitHub Actions, einschließlich
+
+  [36m➢[0m   wiederverwendbarer GitHub-Actions-Workflows.
+
+  [36m➢[0m Zentrales Loggingsystem (Elasticsearch, Kibana, FluentBit, Filebeat).
+
+  [36m➢[0m Monitoring- und Alertingsystem (cAdvisor, Node-Exporter, Prometheus, Grafana).
+
+  [36m➢[0m DDoS-Schutz (Google Cloud Armor) für Load-Balancer-Gateways; Netzwerk-
+
+  [36m➢[0m   konfiguration für NGINX- und HAProxy-Reverse-Proxys.
+
+  [36m➢[0m Regelmäßige Wartung der Cloud-Ressourcen (Google Kubernetes Engines, Google
+
+  [36m➢[0m   Compute Engines) und der Entwicklungswerkzeuge.
+
+  [36m➢[0m Aufbau einer robusten Entwicklungsplattform in der Sovereign Google Cloud;
+
+  [36m➢[0m   IaC zunächst mit Ansible, später GitOps (ArgoCD) für Helm-Chart-Revisionen.
+
+  [36m➢[0m Im Team Migration der gesamten Cloud-Organisation von der bisherigen Sovereign
+
+  [36m➢[0m   Google Cloud in die neue Google Hybrid Cloud.
+
+  [36m➢[0m Automatisierung wiederkehrender Plattform-Supportaufgaben mit Bash & Python.
+
+  [36m➢[0m Backup- und Disaster-Recovery-Verfahren für die Google-Cloud- und
+
+  [36m➢[0m   Kubernetes-Ressourcen.
+
+  [36m➢[0m Ganzheitliche Fehleranalyse von der Clientseite bis zu den Container-Workloads.
+
+  [36m➢[0m Incident Response und Support über ServiceNow im Rahmen der SLAs, inklusive
+
+  [36m➢[0m   systematischer Ursachenanalyse für Anwendungen in Java, C#, TypeScript und
+
+  [36m➢[0m   JavaScript. Post-mortem-Berichte, Entwicklerleitfäden, Betriebshandbücher.
+
+  [1mSoftwareproduktentwicklung — Kieback&Peter GmbH, Berlin[0m
+  [36mSeptember 2021 – Februar 2022 · Vollzeit[0m
+
+  [36m➢[0m Software-Plugin für ein integriertes Testframework zur Prüfung von
+
+  [36m➢[0m   Touch-Displays in der Gebäudeautomation — serielle Schnittstelle und
+
+  [36m➢[0m   Echtzeit-Videostream-Verarbeitung zur UI-Überwachung.
+
+  [36m➢[0m Evaluation von Computer-Vision-Ansätzen; Objekterkennung und Segmentierung per
+
+  [36m➢[0m   Feintuning und Training eines Deep Neural Network (YOLOv4 CNN); Inferenz im
+
+  [36m➢[0m   Python-Plugin.
+
+  [36m➢[0m Aufbereitung, Kuration und Validierung umfangreicher Datensätze für
+
+  [36m➢[0m   überwachtes Lernen.
+
+[1;33mAUSBILDUNG[0m
+
+  [1mB.Eng. Telematik — Technische Hochschule Wildau, Deutschland[0m
+  [36mSeptember 2018 – April 2022[0m
+
+  Telekommunikation und Softwaretechnik mit Schwerpunkt auf intelligenten,
+  vernetzten Systemen — enge Verzahnung von Theorie und Praxis.
+
+  Studienschwerpunkte: Mathematik I–IV, Datenstrukturen & Algorithmen,
+  Betriebssysteme, Software Engineering I–II, Robotik, Verteilte Datenspeicher &
+  Softwaresysteme, Internet Networking, Fahrzeug-Telematiksysteme, Grundlagen
+  der Telekommunikation, Mobilkommunikation, Gebäudeautomation I–II,
+  Betriebswirtschaft, Projektmanagement & IT-Recht.
+
+[2m   $ curl dany.sh/en/cv — english version[0m
+
+<!--# include virtual="/_geo" wait="yes" -->

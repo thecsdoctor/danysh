@@ -1,0 +1,37 @@
+[1;36m
+        _
+     __| | __ _ _ __  _   _   ___| |__
+    / _` |/ _` | '_ \| | | | / __| '_ \
+   | (_| | (_| | | | | |_| |_\__ \ | | |
+    \__,_|\__,_|_| |_|\__, (_)___/_| |_|
+                      |___/
+[0m
+   [2m<!--# include virtual="/_visit" wait="yes" -->[0m
+   [1mDaniyal Ibrahim[0m — DevOps engineer & corporate consultant
+   for the German public sector
+
+   Software developer by profession for years — still one by passion.
+   AWS certified: DevOps Engineer Professional · Developer Associate ·
+   Cloud Practitioner. Fluent in German and English.
+
+   You are reading the plain-text version of this site (curl detected).
+
+   [1;33mContact[0m
+     mail      daniyal.ibrahim10@gmail.com
+     location  📍 located in Berlin,Germany for now
+     linkedin  https://www.linkedin.com/in/daniyal-ibrahim/
+     github    https://github.com/thecsdoctor
+     devto     https://dev.to/@thecsdoctor
+     medium    https://thecsdoctor.medium.com/
+     credly    https://www.credly.com/users/thecsdoctor   certifications
+
+   [1;33mCurriculum vitae[0m
+     english   curl dany.sh/en/cv      (browser: https://dany.sh/en/cv)
+     deutsch   curl dany.sh/de/cv      (browser: https://dany.sh/de/cv)
+
+   [1;33mHosted here[0m
+     status    https://status.thecsdoctor.com   uptime + service status
+
+[2m   $ curl dany.sh — you are here[0m
+
+<!--# include virtual="/_geo" wait="yes" -->

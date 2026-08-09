@@ -1,0 +1,203 @@
+[1;36m
+   Daniyal Ibrahim — Curriculum Vitae[0m
+   [2m30 Jul 2026 · https://dany.sh/en/cv · PDF: https://dany.sh/en/cv.pdf[0m
+
+   [1mDaniyal Ibrahim[0m
+   daniyal.ibrahim10@gmail.com · (+49) 176 6236 1769
+   Dietrich-Bonhoeffer-Str. 9, 15745 Wildau, Germany
+   linkedin.com/in/daniyal-ibrahim · github.com/thecsdoctor
+
+   AWS DevOps Engineer Professional · AWS Developer Associate · AWS Cloud Practitioner
+
+[1;33mSUMMARY[0m
+
+  A DevOps Engineer and corporate consultant for the German Public Sector
+  for nearly four years — and a software developer by profession for years
+  before that, still one by passion. Beyond traditional automations, CI/CDs,
+  infrastructure scripting and YAMLs, I worked as a Cloud Platform & Support
+  Engineer for a client's Sovereign Google Cloud: building the platform in a
+  team effort and supporting 20+ software developer teams. AWS certified,
+  fluent in German and English.
+
+[1;33mEXPERIENCE[0m
+
+  [1mSr. DevOps Engineer — Accenture, Berlin[0m
+  [36mDecember 2024 – present · Full-time[0m
+
+  [1mRole: DevOps & Support Engineer | Supporting a Public-Sector Client[0m
+
+  [36m➢[0m Software application development and delivery in an agile project.
+
+  [36m➢[0m Wrote Infrastructure as Code (ansible playbooks and roles) for automated,
+
+  [36m➢[0m   consistent and repeatable server deployments across AWS EC2s and on-premise
+
+  [36m➢[0m   RHEL servers.
+
+  [36m➢[0m Designed and maintained CI/CD pipelines and shared libraries (jenkins) for
+
+  [36m➢[0m   continuous integration, deployment and delivery.
+
+  [36m➢[0m Configured network-level rules to secure connections between backend, frontend
+
+  [36m➢[0m   and OIDC IdP (keycloak) containers.
+
+  [36m➢[0m Customer-facing tasks: assisted with deployments on on-premise, air-gapped
+
+  [36m➢[0m   servers, documented user manuals and participated in client meetings.
+
+  [36m➢[0m Maintained and enhanced a suite of developer tools to improve productivity and
+
+  [36m➢[0m   collaboration — cutting time and costs, securing credential sharing and
+
+  [36m➢[0m   enhancing observability via custom jenkins automations reconciling application
+
+  [36m➢[0m   services across development and testing stages in the AWS Cloud.
+
+  [36m➢[0m Containerised application services (podman) and all developer tools; migrated
+
+  [36m➢[0m   legacy tools to containers and deployed new ones as containers.
+
+  [36m➢[0m Took the initiative to analyze AWS cloud billing and successfully reduced AWS
+
+  [36m➢[0m   EC2 costs by 28%.
+
+  [36m➢[0m Deployed and maintained a GenAI platform on Azure GPU VMs (NVIDIA A100).
+
+  [36m➢[0m   Designed automation workflows (n8n) integrating code-completion and chat
+
+  [36m➢[0m   assistants with developers' IDEs via the Model Context Protocol. Deployed and
+
+  [36m➢[0m   fine-tuned LLMs (vLLM) with vector storage (Qdrant) and PostgreSQL for memory
+
+  [36m➢[0m   persistence.
+
+  [1mRole: DevOps Engineer | Supporting Accenture Sales[0m
+
+  [36m➢[0m Assisted the sales team in preparing and presenting the slides deck.
+
+  [36m➢[0m As Ceph Subject Matter Expert, spearheaded the technical aspect of an RFP
+
+  [36m➢[0m   response for a Swiss-based Telecom Client — PoCs on architecture, deployment
+
+  [36m➢[0m   and data-migration strategies for a ceph-based distributed storage solution
+
+  [36m➢[0m   with > 8 Petabytes of data.
+
+  [36m➢[0m Delivered solution presentations and technical demonstrations to decision-makers.
+
+  [1mDevOps Engineer — Capgemini, Berlin[0m
+  [36mAugust 2022 – November 2024 · Full-time[0m
+
+  [1mRole: DevOps Engineer Lead[0m
+
+  [36m➢[0m Onboarded developer teams, facilitated meetings with external stakeholders and
+
+  [36m➢[0m   drafted PoCs for managed services, ensuring alignment with client expectations.
+
+  [36m➢[0m Contributed to a DevSecOps community initiative by designing and implementing a
+
+  [36m➢[0m   boilerplate pipeline (GitLab CI) with security-focused steps for maven and npm
+
+  [36m➢[0m   project lifecycles.
+
+  [1mRole: DevOps and Cloud Platform Engineer[0m
+
+  [36m➢[0m In a team effort, implemented a multi-tenant cloud platform in Google's Sovereign
+
+  [36m➢[0m   Cloud with strict project isolation and security controls; provisioned cloud
+
+  [36m➢[0m   and kubernetes resources with IaC (Terraform and Ansible).
+
+  [36m➢[0m Set up and maintained shared services: Ceph-based S3 storage cluster, GitHub
+
+  [36m➢[0m   Enterprise, GitHub Actions self-hosted runners, Nexus Repository Manager,
+
+  [36m➢[0m   SonarQube, Passbolt, iTop, Kibana, Grafana and many more self-hosted tools.
+
+  [36m➢[0m Crafted CI/CD pipelines for GitLab CI and GitHub Actions, including reusable
+
+  [36m➢[0m   GitHub Actions workflows for project-specific use cases.
+
+  [36m➢[0m Implemented and maintained a Centralized Logging System (Elasticsearch, Kibana,
+
+  [36m➢[0m   FluentBit, Filebeat).
+
+  [36m➢[0m Crafted and maintained a Monitoring and Alerting System (cAdvisor, node-exporter,
+
+  [36m➢[0m   Prometheus and Grafana).
+
+  [36m➢[0m Implemented DDoS protection (Google Cloud Armor) for load balancer gateways and
+
+  [36m➢[0m   configured network settings for NGINX and HAProxy reverse proxies.
+
+  [36m➢[0m Regular maintenance of cloud resources (Google Kubernetes Engines, Google Compute
+
+  [36m➢[0m   Engines) and software development and lifecycle tools.
+
+  [36m➢[0m Built a resilient development platform in the sovereign google cloud; IaC
+
+  [36m➢[0m   initially with ansible, later shifted to GitOps (ArgoCD) for helm chart
+
+  [36m➢[0m   revisions in kubernetes.
+
+  [36m➢[0m In a team effort, migrated the entire cloud organisation from the legacy Google's
+
+  [36m➢[0m   Sovereign Cloud to the new Google's Hybrid Cloud.
+
+  [36m➢[0m Took initiatives to automate redundant cloud platform support tasks using Bash
+
+  [36m➢[0m   & Python.
+
+  [36m➢[0m Implemented backup and disaster recovery procedures for the Google Cloud and
+
+  [36m➢[0m   Kubernetes internal resources.
+
+  [36m➢[0m Executed end-to-end issue analysis from the client side to container workloads
+
+  [36m➢[0m   in Kubernetes.
+
+  [36m➢[0m Incident response and support request handling via ServiceNow in compliance with
+
+  [36m➢[0m   SLAs, including systematic root cause analysis in complex cloud environments
+
+  [36m➢[0m   for applications in Java, C#, TypeScript and JavaScript. Curated post-mortem
+
+  [36m➢[0m   reports, developer guides and operational manuals for the platform.
+
+  [1mSoftware Product Development — Kieback&Peter GmbH, Berlin[0m
+  [36mSeptember 2021 – February 2022 · Full-time[0m
+
+  [36m➢[0m Crafted a software plugin for an integrated testing framework to test touch
+
+  [36m➢[0m   displays used in facility automation systems — serial-interface control plus
+
+  [36m➢[0m   real-time video stream processing to observe the UI for anomalies.
+
+  [36m➢[0m Researched computer vision alternatives; added object detection and segmentation
+
+  [36m➢[0m   to video streams by fine-tuning and training a Deep Neural Network (YOLOv4 CNN)
+
+  [36m➢[0m   model; added inference capabilities to the plugin (Python).
+
+  [36m➢[0m Prepared, curated and validated extensive datasets for supervised learning to
+
+  [36m➢[0m   ensure optimal model performance and framework integration.
+
+[1;33mEDUCATION[0m
+
+  [1mB.Eng. Telematics — University of Applied Sciences Wildau, Germany[0m
+  [36mSeptember 2018 – April 2022[0m
+
+  Telecommunications and software engineering with a focus on intelligent,
+  networked systems, combining theory with practical application.
+
+  Area of studies: Mathematics I–IV, Data Structures & Algorithms, Operating
+  Systems, Software Engineering I–II, Robotics, Distributed Data Storage &
+  Software Systems, Internet Networking, Vehicle Telematic Systems, Fundamentals
+  of Telecommunications, Mobile Communications, Facility Automation I–II,
+  Business Administration, Project Management & IT-Law.
+
+[2m   $ curl dany.sh/de/cv — deutsche fassung[0m
+
+<!--# include virtual="/_geo" wait="yes" -->
