@@ -32,6 +32,4 @@
    [1;33mHosted here[0m
      status    https://status.thecsdoctor.com   uptime + service status
 
-[2m   $ curl dany.sh — you are here[0m
-
 <!--# include virtual="/_geo" wait="yes" -->
